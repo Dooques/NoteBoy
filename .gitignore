@@ -1,0 +1,8 @@
+## .NET
+bin/
+obj/
+
+## IDE
+.vs/
+.idea/
+*.user
